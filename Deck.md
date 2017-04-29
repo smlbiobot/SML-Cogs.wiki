@@ -63,7 +63,7 @@ To list the decks added by another user, add that as the last parameter.
 
 To rename a deck, you must know the deck_id, which is the number associated with a deck when you run the `!deck list` command. Multi-word names with spaces should be surrounded in quotes.
 
-`!deck name 1 "3M Minions Cycle`
+`!deck rename 1 "3M Minions Cycle`
 
 ![Renaming decks](https://github.com/smlbiobot/SML-Cogs/blob/master/wiki/img/deck/deck-rename.png)
 
